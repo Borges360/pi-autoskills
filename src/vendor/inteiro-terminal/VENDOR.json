@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "package": "@inteiro/terminal",
-  "version": "2.0.0-rc.1",
+  "version": "2.0.1",
   "contract": "1.0.0",
   "format": "ts",
   "entry": "pi.ts",
   "source": {
     "repository": "https://github.com/Borges360/ids.git",
     "path": "packages/terminal/src",
-    "commit": "b9073f6436246f7d23a0185a7420454b13ebda7a",
-    "packageCommit": "b9073f6436246f7d23a0185a7420454b13ebda7a",
-    "date": "2026-11-25T10:32:40.000Z",
+    "commit": "4cf188c7c129f8cb1ea509f5a0ea0735de81d2db",
+    "packageCommit": "0cade1726312f43fcd44ddd8b3cce743c40bee6e",
+    "date": "2026-12-23T21:22:04.000Z",
     "dirty": false
   },
   "externals": [
@@ -79,8 +79,8 @@
     {
       "path": "pi-themes.ts",
       "upstream": "packages/terminal/src/pi-themes.ts",
-      "upstreamSha256": "bc8032ebf083c5897a5345eb9d019e92c4ac9571e7eca65f88ca4626dca842a7",
-      "sha256": "bc8032ebf083c5897a5345eb9d019e92c4ac9571e7eca65f88ca4626dca842a7"
+      "upstreamSha256": "0b2fcd8f2e4b982383a3541f668a398712c4643da95d1383e868f0aa8e5f439f",
+      "sha256": "0b2fcd8f2e4b982383a3541f668a398712c4643da95d1383e868f0aa8e5f439f"
     },
     {
       "path": "pi.ts",
