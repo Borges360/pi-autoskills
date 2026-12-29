@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### Mudanças técnicas
+- O GitHub Actions passou a rodar só verificações curtas; testes e build ficam no Jenkins.
+- Merges com texto livre e reversões não travam mais o versionamento automático.
+- A automação do GitHub ficou só com a abertura de pedidos de integração e o versionamento; segredos continuam verificados no Actions, por o repositório ser público.
+
+## 0.2.0 — 2026-12-24
+
 ### Themes
 
 - On load, the extension copies the terminal adapter's color themes to `<agent-dir>/themes/` and lists them in the running session, so they appear in `/settings` without a separate install. It never selects a theme or overwrites an edited one; `PI_DESIGN_THEMES=off` skips the copy.
