@@ -4,15 +4,11 @@ import { test } from 'node:test';
 
 const read = (path) => readFileSync(path, 'utf8');
 
-test('Pi Autoskills specialization copies are identical and owned by this project', () => {
+test('Pi Autoskills specialization is owned by this project', () => {
   const skill = read('.agents/skills/pi-autoskills/SKILL.md');
-  const cursorSkill = read('.cursor/skills/pi-autoskills/SKILL.md');
   const metadata = read('.agents/skills/pi-autoskills/metadata.yaml');
-  const cursorMetadata = read('.cursor/skills/pi-autoskills/metadata.yaml');
   assert.ok(skill.length > 0);
-  assert.equal(cursorSkill, skill);
-  assert.equal(cursorMetadata, metadata);
-  for (const field of ['id: pi-autoskills', 'owner: pi-autoskills', 'version: 1.0.0', 'product-local; Pi, Codex and Cursor']) {
+  for (const field of ['id: pi-autoskills', 'owner: pi-autoskills', 'version: 1.0.0', 'product-local; Pi']) {
     assert.ok(metadata.includes(field), field);
   }
 });

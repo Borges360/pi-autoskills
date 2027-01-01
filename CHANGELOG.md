@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## 0.3.0 — 2027-01-01
+
+### Mudanças de negócio
+- Lançar versão passa a ter aprovação: um pedido de integração leva a `develop` para a release antes de a versão existir, e a versão publicada sai sempre da `main`.
+
+### Mudanças técnicas
+- Configuração do Cursor e do Codex removida; o repositório atende só o Claude Code e o Pi.
+- O GitHub Actions passou a rodar só verificações curtas; testes e build ficam no Jenkins.
+- Merges com texto livre e reversões não travam mais o versionamento automático.
+- A automação do GitHub ficou só com a abertura de pedidos de integração e o versionamento; segredos continuam verificados no Actions, por o repositório ser público.
+- Automação de versão no GitHub Actions passa ao fluxo com aprovação, com fechamento automático do changelog e branches `ajuste/` e `retorno/`.
+
+## 0.2.0 — 2026-12-24
+
 ### Themes
 
 - On load, the extension copies the terminal adapter's color themes to `<agent-dir>/themes/` and lists them in the running session, so they appear in `/settings` without a separate install. It never selects a theme or overwrites an edited one; `PI_DESIGN_THEMES=off` skips the copy.
