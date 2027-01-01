@@ -9,7 +9,7 @@ project contract does not declare a design-system consumer; do not infer
 adoption from shared tools or legal asset notices. Pi consumes
 .agents/skills.
 
-Gitflow: feature/* from develop; integrate into develop; release/* from develop;
+Gitflow: feature/* from develop; integrate into develop; release/* is created by the automation and receives develop through a PR;
 merge the validated release into main and back into develop. Never publish
 without an explicit user request. Tests: npm test. Lint: npm run lint.
 Build: npm run build. Benchmark: npm run benchmark. Schema changes require
